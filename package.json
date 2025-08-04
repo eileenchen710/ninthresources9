@@ -1,0 +1,22 @@
+{
+  "name": "komito-co-working-template",
+  "version": "1.0.0",
+  "description": "Komito Co-working HTML Template",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/public/index.html --watch=/public",
+    "dev": "live-server --port=3000 --open=/public/index.html --watch=/public --entry-file=/public/index.html",
+    "serve": "live-server --port=8080 --open=/public/index.html --watch=/public"
+  },
+  "keywords": [
+    "html",
+    "template",
+    "co-working",
+    "komito"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+} 
